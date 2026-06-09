@@ -1,0 +1,18 @@
+# Data
+data/raw/          # PDFs tracked manually; too large for git
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+data/processed/_dev_notes.md

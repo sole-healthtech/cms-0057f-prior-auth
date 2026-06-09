@@ -1,0 +1,23 @@
+payer,market,disclosure_url,disclosure_format,structure_type,date_accessed,last_verified,disclosure_status,notes
+UnitedHealthcare,MA,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf,PDF,html_pdf_split,2026-06-07,2026-06-07,confirmed,"H-contract level; excludes drugs, non-integrated entities, capitated delegates, BH/PH/dental delegates"
+UnitedHealthcare,Medicaid,https://www.uhc.com/legal/cms-interoperability-prior-authorization/medicaid,HTML,summary_statistics,2026-06-07,2026-06-07,confirmed,"Summary stats on HTML page; plan-level detail unclear"
+UnitedHealthcare,ACA_QHP,https://www.uhc.com/legal/cms-interoperability-prior-authorization/aca-marketplace,HTML,summary_statistics,2026-06-07,2026-06-07,confirmed,
+UnitedHealthcare,Employer,https://www.uhc.com/legal/cms-interoperability-prior-authorization/employer-and-individual,HTML,summary_statistics,2026-06-07,2026-06-07,confirmed,
+Aetna (CVS Health),MA,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf,PDF,narrative_text,2026-06-07,2026-06-07,extracted,"84-page PDF; percentages only no raw counts; not linked from site navigation"
+Aetna (CVS Health),Medicaid,,,,,pending_location,
+Aetna (CVS Health),ACA_QHP,,,,,pending_location,
+Humana,MA,https://provider.humana.com/coverage-claims/prior-authorizations/prior-authorization-metrics,PDF,structured_table,2026-06-07,2026-06-07,extracted,"41 separate PDFs — 32 MA H-contracts + 9 state Medicaid files. JavaScript-rendered portal page. Raw counts provided."
+Humana,Medicaid,https://provider.humana.com/coverage-claims/prior-authorizations/prior-authorization-metrics,PDF,structured_table,2026-06-07,2026-06-07,extracted,"9 state-level Medicaid PDFs. Raw counts provided."
+Elevance Health,MA,,,,,pending_location,
+Elevance Health,Medicaid_MCO,https://www.anthem.com/in/medicaid/referrals-preapprovals-prior-authorizations,PDF,embedded_utilization_report,2026-06-07,2026-06-07,confirmed,"Indiana Medicaid only. Metrics embedded in 47-page utilization report. IF-009, IF-010, IF-011." 
+Elevance Health,ACA_QHP,,,,,pending_location,
+Centene,Medicaid_MCO,,,,,pending_location,
+Centene,MA,,,,,pending_location,
+Molina Healthcare,Medicaid_MCO,https://www.molinahealthcare.com/providers/ne/medicaid/Claims/priorauth.aspx,HTML,embedded_accordion,2026-06-08,2026-06-08,confirmed,"Nebraska CHIP only. Inline HTML table in collapsible accordion section."
+Molina Healthcare,MA,,,,,pending_location,
+Cigna Healthcare,MA,,,,,pending_location,
+Cigna Healthcare,ACA_QHP,https://www.cigna.com/static/www-cigna-com/docs/tennessee-annual-prior-authorization-statistics-2025.pdf,PDF,procedure_level_detail,2026-06-08,2026-06-08,confirmed,"Tennessee annual only. 1122-page procedure-level detail. No aggregate summary. IF-013."
+Kaiser Permanente,MA,https://healthy.kaiserpermanente.org/legal-regulatory/reports/cms-prior-authorization,PDF,structured_table,2026-06-08,2026-06-08,confirmed,"All regions. PDF + XML per region. IF-014."
+New Jersey Medicaid FFS,Medicaid_FFS,https://www.nj.gov/humanservices/dmahs/news/metrics/CY%202025%20FFS%20Prior%20Authorization%20Metrics%20Report.pdf,PDF,structured_table,2026-06-07,2026-06-07,confirmed,"State-level FFS; 0.27% denial rate; 889627 total standard requests"
+Utah Medicaid FFS,Medicaid_FFS,https://medicaid-documents.dhhs.utah.gov/Documents/pdfs/Prior%20Authorization%20Annual%20Metrics%20Report_2025.pdf,PDF,structured_table,2026-06-07,2026-06-07,confirmed,"50385 total PAs; note: 13070 requests excluded from timeframe analysis"
+California DHCS Medi-Cal FFS,Medicaid_FFS,https://www.dhcs.ca.gov/vi/provgovpart/Documents/Interoperability-Prior-Auth-Metrics-Reports/Medi-Cal-2025-Prior-Auth-Metrics.pdf,PDF,structured_table,2026-06-07,2026-06-07,confirmed,"Standard and expedited reported combined; avg 4 days / median 2 days"
