@@ -70,7 +70,7 @@ This project collects data **directly from payer-published CMS-0057-F disclosure
 | Elevance Health (Anthem) | Medicaid (Indiana) | PDF embedded in utilization report | https://www.anthem.com/in/medicaid/referrals-preapprovals-prior-authorizations |
 | Centene | Medicaid, MA, ACA | Fragmented across subsidiary domains (WellCare, Health Net, Ambetter) | centene.com — no disclosure |
 | Cigna Healthcare | ACA (Tennessee) | PDF (1,122-page procedure-level detail) | https://www.cigna.com/static/www-cigna-com/docs/tennessee-annual-prior-authorization-statistics-2025.pdf |
-| Kaiser Permanente | MA + Medicaid (9 regions) | PDF + XML per region | https://healthy.kaiserpermanente.org/legal-regulatory/reports/cms-prior-authorization |
+| Kaiser Permanente | MA + Medicaid (8 regions) | PDF + XML per region | https://healthy.kaiserpermanente.org/legal-regulatory/reports/cms-prior-authorization |
 | Molina Healthcare | Medicaid (Nebraska CHIP) | Inline HTML table on provider page | https://www.molinahealthcare.com/providers/ne/medicaid/Claims/priorauth.aspx |
 | New Jersey Medicaid FFS | Medicaid FFS | PDF | https://www.nj.gov/humanservices/dmahs/news/metrics/CY%202025%20FFS%20Prior%20Authorization%20Metrics%20Report.pdf |
 | California Medi-Cal FFS | Medicaid FFS | PDF | https://www.dhcs.ca.gov/vi/provgovpart/Documents/Interoperability-Prior-Auth-Metrics-Reports/Medi-Cal-2025-Prior-Auth-Metrics.pdf |
