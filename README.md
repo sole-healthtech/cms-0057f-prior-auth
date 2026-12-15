@@ -3,7 +3,7 @@
 **Author:** Sole Erwin, RN, BSN  
 **GitHub Org:** [sole-healthtech](https://github.com/sole-healthtech)  
 **Report Year:** CY 2025 (first mandatory disclosure year)  
-**Status:** v0.1 — Initial payer cohort complete (10 payers, 64 rows, 14 infrastructure findings). EDA and additional payers in progress.
+**Status:** v0.1 — Initial payer cohort complete: 10 payers, 9 of them with extracted metrics (64 rows), and 14 infrastructure findings. `payer_manifest.csv` tracks 11 payers; see [Payer Counts](#payer-counts). EDA and additional payers in progress.
 
 > **Notice:** This repository utilizes entirely public regulatory disclosure data published by payers in compliance with CMS-0057-F (CMS Interoperability and Prior Authorization Final Rule). All analyses are based strictly on primary-source public records accessed March–June 2026. This project is intended for educational and clinical AI governance benchmarking purposes only. The data, findings, and methodology contained herein are not intended for use in clinical decision-making, patient care, or production-level healthcare environments and have not been validated for safety, compliance, or regulatory requirements. For inquiries regarding clinical AI governance, data validation, or consulting engagements, contact: sole.clinicalai@outlook.com
 
@@ -76,6 +76,20 @@ This project collects data **directly from payer-published CMS-0057-F disclosure
 | California Medi-Cal FFS | Medicaid FFS | PDF | https://www.dhcs.ca.gov/vi/provgovpart/Documents/Interoperability-Prior-Auth-Metrics-Reports/Medi-Cal-2025-Prior-Auth-Metrics.pdf |
 
 Data were collected directly from payer-published reports. Each row in the dataset includes a `source_url` field linking to the original disclosure document.
+
+### Payer Counts
+
+Three payer counts appear in this repository. All three count at the same level, a parent organization or a state FFS program (not a plan or contract); they differ only in which payers they include.
+
+| Count | Where | What it counts |
+|---|---|---|
+| 11 | `payer_manifest.csv`, distinct `payer` values | Every payer tracked for source discovery, whatever its status: 8 parent organizations and 3 state Medicaid FFS programs (New Jersey, California, Utah). |
+| 10 | Payer cohort table above | The 11 tracked payers except Utah Medicaid FFS, whose disclosure has been located but not yet extracted. |
+| 9 | `pa_metrics_cy2025.csv`, distinct `payer` values | Payers with at least one row in the dataset: the 10 cohort payers except Centene, whose manifest rows are still `pending_location` (no disclosure URL recorded). Centene publishes no CMS-0057-F disclosure at centene.com, and its subsidiary brands' disclosures have not been collected yet (IF-012). |
+
+Rows are not payers: the manifest's 22 rows are payer × market pairs, and the 64 rows of `pa_metrics_cy2025.csv` are reporting units such as MA contracts, state plans, and national aggregates.
+
+Payer names are not identical across files. `Elevance Health` in the manifest is `Elevance Health (Anthem)` in the metrics file, and `California DHCS Medi-Cal FFS` in both CSVs is "California Medi-Cal FFS" in the table above. Match payers by organization, not by exact name, when checking these counts.
 
 ---
 
